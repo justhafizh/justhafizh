@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Muhammad Hafizh</h1>
+<h1 align="center">Hi 👋, I'm Hafizh</h1>
 <p align="center">
   <a href="https://www.credly.com/badges/57d09b75-1cf1-4650-92f7-7edefd4cb65f/public_url" target="_blank" rel="noreferrer"><img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner" width="40" height="40"/></a>
 </p>
